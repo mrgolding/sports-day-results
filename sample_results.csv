@@ -1,0 +1,15 @@
+id,name,house,year,event,type,mark
+1001,Ploy S,Garuda,9,100m,TRACK,13.42
+1001,Ploy S,Garuda,9,Long Jump,FIELD,4.15
+1002,Tom W,Naga,9,100m,TRACK,12.98
+1002,Tom W,Naga,9,Shot Put,FIELD,8.40
+1003,Mei L,Erawan,10,100m,TRACK,13.10
+1003,Mei L,Erawan,10,Long Jump,FIELD,4.62
+1004,Arjun P,Kinnaree,10,100m,TRACK,12.71
+1004,Arjun P,Kinnaree,10,Shot Put,FIELD,9.05
+1005,Nok T,Garuda,11,Long Jump,FIELD,4.88
+1005,Nok T,Garuda,11,Shot Put,FIELD,7.95
+1006,Sam K,Naga,11,100m,TRACK,13.10
+1006,Sam K,Naga,11,Long Jump,FIELD,4.40
+1007,Lena B,Erawan,9,Shot Put,FIELD,8.12
+1008,Kai R,Kinnaree,11,Long Jump,FIELD,3.98
